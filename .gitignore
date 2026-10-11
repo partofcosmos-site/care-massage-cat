@@ -1,0 +1,21 @@
+# KiCad
+*.kicad_prl
+*.bak
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*.lck
+
+# Arduino / PlatformIO
+.vscode/
+.idea/
+build/
+*.bin
+*.elf
+*.hex
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log

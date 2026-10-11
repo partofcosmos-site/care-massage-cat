@@ -1,0 +1,21 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d4f3b182-901e-4509-b68a-7848e3d8101a")
+	(paper "A4")
+	(title_block
+		(title "care_massage_cat")
+		(date "2026-10-12")
+		(rev "v1.0")
+		(company "Debanjan Biswas")
+		(comment 1 "XIAO ESP32-C3 + MPU-6050 + Dual Coin Vibration Massager")
+	)
+	(lib_symbols
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

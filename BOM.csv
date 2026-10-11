@@ -1,0 +1,10 @@
+Part,Description,Qty,UnitPrice,Total,Vendor
+Seeed XIAO ESP32C3,RISC-V MCU with Wi-Fi & BLE,1,4.90,4.90,Seeed Studio
+GY-521 MPU-6050,6-DOF Accelerometer & Gyroscope,1,1.80,1.80,Amazon
+Coin Vibration Motor 1027,3V Micro Vibration Motor,2,1.20,2.40,Amazon
+2N2222 NPN Transistor,TO-92 Motor Switching,2,0.25,0.50,Amazon
+1N4148 Diode,Flyback Protection Diode,2,0.15,0.30,Amazon
+10k Resistor,1/4W 1% Resistor,4,0.05,0.20,Amazon
+Tactile Button,6x6mm Momentary Button,1,0.25,0.25,Amazon
+Custom 2-Layer PCB,JLCPCB Prototype,1,4.00,4.00,JLCPCB
+JST-PH 2.0 Connector,Battery Connector,1,0.80,0.80,Amazon
